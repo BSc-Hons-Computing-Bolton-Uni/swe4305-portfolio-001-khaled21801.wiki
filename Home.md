@@ -20,7 +20,7 @@ module and provide grounding for other subsequent modules such as Advanced Progr
 Web Design and Programming and Machine Learning. The following GAME attributes are
 addressed: Problem Solver, Effective Communicator, and Adaptable.
 
-##Learning Outcomes
+## Learning Outcomes
 | Module Learning Outcomes |
 |--------------------------|
 | LO1: Summarise the basic principles of object-oriented program design |
