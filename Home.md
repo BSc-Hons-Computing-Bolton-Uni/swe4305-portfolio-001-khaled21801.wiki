@@ -1,5 +1,6 @@
-# Introduction
+## Introduction
 Module Description
+
 This module aims to give you a thorough introduction to the theory and practice of
 object-oriented programming. For most students taking this module, this will be a first insight
 into computer programming using an object-oriented (OO) programming language so no prior
