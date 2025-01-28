@@ -28,4 +28,4 @@ addressed: Problem Solver, Effective Communicator, and Adaptable.
 | LO3: Demonstrate systematic testing of programmed solutions to identify and correct syntax, semantic and logical errors |
 | LO4: Present effective use of modelling standards to represent system structure, behaviour and interaction |
 
-<img width="932" alt="Screenshot area " src="https://github.com/user-attachments/assets/22754f7f-fcec-4949-a548-3961eb149f46" />
+
