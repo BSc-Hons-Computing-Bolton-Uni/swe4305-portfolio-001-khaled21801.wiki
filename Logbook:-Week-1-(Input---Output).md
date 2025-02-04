@@ -1,6 +1,6 @@
 **Task 1: Displaying "Hello World!"**
 
-n this task, a line of code was added within the main method to output the text "Hello World!" to the screen.
+In this task, a line of code was added within the main method to output the text "Hello World!" to the screen.
 
 
 ![image alt](https://github.com/khaled21801/swe4305/blob/dadc92e19c0491f3861fc5001da1ad844d68655d/Screenshot%202025-01-27%20103701.png)
