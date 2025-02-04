@@ -9,7 +9,23 @@ In the second track, I Changed the output of "Hello World!" so that the program 
 
 ![image alt](https://github.com/khaled21801/swe4305/blob/efcd535a2ef028f140ea999dd5521c00fe7df4ef/Screenshot%202025-01-27%20121013%203.png)
 
+
 **Task 3**
+
 For this task, a program has been designed to ask the user to enter values for the length and height of a rectangle and then output the perimeter and area of the rectangle to the screen. 
+
+
 <img width="959" alt="Screenshot 2025-01-28 144426" src="https://github.com/user-attachments/assets/ad79a3d7-6239-4333-aa48-6e92bb65e2dc" />
+
+
 <img width="440" alt="Screenshot 2025-02-04 140019" src="https://github.com/user-attachments/assets/59fd604b-1a60-4bf4-8ee1-5a562716b1c0" />
+
+
+**Task 4**
+
+In task 4, a program calculates and displays the average of two numbers entered by the user. 
+
+
+<img width="959" alt="the average of two numbers " src="https://github.com/user-attachments/assets/f6d6d08b-9c5c-40fa-be64-feb24c0cd1e2" />
+
+<img width="959" alt="outPut the average of two numbers " src="https://github.com/user-attachments/assets/a3f902d5-652c-46b4-9bd2-eefdf0af91fc" />
