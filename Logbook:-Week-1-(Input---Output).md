@@ -8,9 +8,11 @@ In this task, a line of code was added within the main method to output the text
 
 **Task 2: Personalised Greeting**
 
+
 In this task, the program was modified to accept user input for their name and then display a personalized greeting. Instead of "Hello World!", the program now greets the user by name, for example, "Hello Khaled!".
 
 ![image alt](https://github.com/khaled21801/swe4305/blob/efcd535a2ef028f140ea999dd5521c00fe7df4ef/Screenshot%202025-01-27%20121013%203.png)
+
 
 
 **Task 3: Calculating the Perimeter and Area of a Rectangle**
@@ -26,31 +28,43 @@ For this task, a program was designed to prompt the user to enter values for the
 
 **Task 4: Calculating the Average of Two Numbers**
 
+
 In this task, a program was implemented to take two user-inputted numbers, compute their average, and display the result.
+
 
 
 <img width="959" alt="the average of two numbers " src="https://github.com/user-attachments/assets/f6d6d08b-9c5c-40fa-be64-feb24c0cd1e2" />
 
+
 <img width="959" alt="outPut the average of two numbers " src="https://github.com/user-attachments/assets/a3f902d5-652c-46b4-9bd2-eefdf0af91fc" />
+
+
 
 **Task 5: Swapping Two Integer Values**
 
+
 This program allows the user to enter two integer values. It first outputs them in the original order entered and then swaps their values before displaying the reversed order.
 
+
 <img width="959" alt="order (swapped)" src="https://github.com/user-attachments/assets/7d9b8ca4-8a33-437b-95c4-f5bb6a81d41e" />
+
 
 
 <img width="942" alt="output order (swapped)" src="https://github.com/user-attachments/assets/1ecf22b8-a3b5-4d63-af1b-01aacaccb6d8" />
 
 
 
+
 **Task 6: Calculating Year of Birth**
+
 
 
 A program was designed to allow a user to input their age. The program then calculates and outputs the year in which the user was born.
 
 
+
 <img width="959" alt="age" src="https://github.com/user-attachments/assets/103cc1aa-a136-4810-9d92-42143f3b3633" />
+
 
 
 <img width="683" alt="out put of the age" src="https://github.com/user-attachments/assets/72f69305-7a2a-406b-8ea7-2d385d7ad4cf" />
@@ -59,7 +73,10 @@ A program was designed to allow a user to input their age. The program then calc
 
 **Task 7: Calculating Age in Days**
 
+
+
 In this task, the previous solution was modified to request the user’s full date of birth instead of just their age. The program then calculates the exact number of days the user has lived up to the current date.
+
 
 
 <img width="937" alt="age in das" src="https://github.com/user-attachments/assets/2adeaa70-545b-44b3-9556-209a838a6e45" />
@@ -82,10 +99,14 @@ This program converts a user-entered number of feet into miles, using the conver
 
 **Task 9: Calculating Interest on Savings**
 
+
+
 This program computes the amount of interest earned on a savings account deposit over one year at a fixed interest rate of 1%. The user enters the deposit amount, and the program calculates and displays the total balance after interest is applied.
 
 
+
 <img width="959" alt="££" src="https://github.com/user-attachments/assets/fd08461d-b211-491b-b9f9-c4ed72c0f1ef" />
+
 
 
 
