@@ -8,3 +8,8 @@ In the first task, I added a line of code within the main method that outputs th
 In the second track, I Changed the output of "Hello World!" so that the program outputs a personal greeting to the name entered ("Hello khaled!").
 
 ![image alt](https://github.com/khaled21801/swe4305/blob/efcd535a2ef028f140ea999dd5521c00fe7df4ef/Screenshot%202025-01-27%20121013%203.png)
+
+**Task 3**
+For this task, a program has been designed to ask the user to enter values for the length and height of a rectangle and then output the perimeter and area of the rectangle to the screen. 
+<img width="959" alt="Screenshot 2025-01-28 144426" src="https://github.com/user-attachments/assets/ad79a3d7-6239-4333-aa48-6e92bb65e2dc" />
+<img width="440" alt="Screenshot 2025-02-04 140019" src="https://github.com/user-attachments/assets/59fd604b-1a60-4bf4-8ee1-5a562716b1c0" />
