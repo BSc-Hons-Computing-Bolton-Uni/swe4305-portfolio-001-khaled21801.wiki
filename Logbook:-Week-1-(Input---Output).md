@@ -29,3 +29,16 @@ In task 4, a program calculates and displays the average of two numbers entered 
 <img width="959" alt="the average of two numbers " src="https://github.com/user-attachments/assets/f6d6d08b-9c5c-40fa-be64-feb24c0cd1e2" />
 
 <img width="959" alt="outPut the average of two numbers " src="https://github.com/user-attachments/assets/a3f902d5-652c-46b4-9bd2-eefdf0af91fc" />
+
+**Task 5**
+
+This program allows the user to enter two integer values. The program then outputs the original order they were entered, then will output the values in reverse order (swapped). 
+
+<img width="959" alt="order (swapped)" src="https://github.com/user-attachments/assets/7d9b8ca4-8a33-437b-95c4-f5bb6a81d41e" />
+
+<img width="942" alt="output order (swapped)" src="https://github.com/user-attachments/assets/1ecf22b8-a3b5-4d63-af1b-01aacaccb6d8" />
+
+
+**Task 6**
+A program has been designed to allow a user to type in their age. Then the program should work out which year they were born and output this to the screen. 
+
