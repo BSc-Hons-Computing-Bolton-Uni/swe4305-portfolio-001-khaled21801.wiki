@@ -92,3 +92,11 @@ Maximum mark
 Mean mark
 
 <img width="956" alt="11" src="https://github.com/user-attachments/assets/423872f3-649c-47df-a025-7eafda0736f9" />
+
+
+**The output**
+
+
+<img width="949" alt="the output week 4" src="https://github.com/user-attachments/assets/1b8588b4-bb36-4a87-8616-724535479a69" />
+
+
