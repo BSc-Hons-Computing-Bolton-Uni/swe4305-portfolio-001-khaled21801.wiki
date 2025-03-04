@@ -8,6 +8,7 @@ Includes getters for title and play count, and a to String method to display son
 <img width="959" alt="pro 1" src="https://github.com/user-attachments/assets/828089cc-6aab-4477-8e1f-c912378c4db4" />
 
 
+
 **Music Streaming App class:**
 
 
@@ -64,4 +65,4 @@ Displays a menu for the user and continuously processes user input to add, remov
 <img width="959" alt="pro 3" src="https://github.com/user-attachments/assets/1526d988-abea-4fd3-a986-c0c226a04268" />
 
 
-**The output**
+
