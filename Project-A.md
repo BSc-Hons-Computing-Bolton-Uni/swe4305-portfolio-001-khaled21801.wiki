@@ -65,4 +65,13 @@ Displays a menu for the user and continuously processes user input to add, remov
 <img width="959" alt="pro 3" src="https://github.com/user-attachments/assets/1526d988-abea-4fd3-a986-c0c226a04268" />
 
 
+**The output**
+
+
+<img width="959" alt="out 6" src="https://github.com/user-attachments/assets/0feee0fe-9c96-49d8-adbf-bc470871749b" />
+<img width="959" alt="out 1" src="https://github.com/user-attachments/assets/5ad604ca-4c90-4ad7-b81d-10cb8b0a68e5" />
+<img width="959" alt="out 2" src="https://github.com/user-attachments/assets/ad3e50c3-e910-4920-82a6-32af7e18c6cd" />
+<img width="947" alt="out 3" src="https://github.com/user-attachments/assets/067f39eb-7244-4c29-9ffe-30e5304ef82a" />
+<img width="952" alt="out 4" src="https://github.com/user-attachments/assets/88d9e524-93fe-40c8-b22d-281919cc6b3e" />
+<img width="959" alt="out 5" src="https://github.com/user-attachments/assets/158d412f-982e-498e-bd7e-8129f395ad15" />
 
