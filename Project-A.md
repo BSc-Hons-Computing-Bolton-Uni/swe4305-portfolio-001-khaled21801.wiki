@@ -46,7 +46,14 @@ Allows the user to remove a song by title. It checks if the song exists and remo
 It prints all the songs in the list. If there are no songs, a message indicates that.
 
 
-<img width="959" alt="pro 7" src="https://github.com/user-attachments/assets/316b581b-a71b-4e70-8feb-5e33c0ea1fd8" />
+<img width="627" alt="print" src="https://github.com/user-attachments/assets/ba9496a0-803e-4a84-8636-e70806135e8f" />
+
+**print Songs Above Play Count method:**
+
+It prompts the user to enter a minimum play count and prints songs with a higher play count than the input.
+
+
+<img width="959" alt="pro 7" src="https://github.com/user-attachments/assets/24f0cd69-f9dd-410d-9d9f-35e8faa887f7" />
 
 
 **Main loop run method:**
