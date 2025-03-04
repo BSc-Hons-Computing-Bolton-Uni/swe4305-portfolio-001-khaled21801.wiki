@@ -62,3 +62,6 @@ Displays a menu for the user and continuously processes user input to add, remov
 
 
 <img width="959" alt="pro 3" src="https://github.com/user-attachments/assets/1526d988-abea-4fd3-a986-c0c226a04268" />
+
+
+**The output**
