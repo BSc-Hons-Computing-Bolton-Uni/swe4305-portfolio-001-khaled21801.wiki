@@ -20,7 +20,7 @@ It contains the main logic for the music streaming app, including managing a lis
 
 **Initialise Songs method:**
 
-Initializes a list of sample songs when the application starts.
+Initialises a list of sample songs when the application starts.
 
 
 <img width="953" alt="pro 4" src="https://github.com/user-attachments/assets/042d2627-2e6c-452c-bc54-e7bd6508c6da" />
