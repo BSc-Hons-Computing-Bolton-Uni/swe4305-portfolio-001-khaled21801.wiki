@@ -70,9 +70,7 @@ Test: Verifies the remove Song method of the Music Streaming App class.
 Adds a song, then removes it and checks the list size.
 Attempts to remove a non-existent song and ensures the list remains empty.
 
-**Evidence of Test Pass**
 
-.................................
 
 **Test Print All Song**
 
@@ -84,9 +82,7 @@ Test: Verifies the print All Songs method by adding two songs and checking if th
 Assertion: Compares the captured printed output to the expected string format.
 
 
-**Evidence of Test Pass**
 
-................................
 
 **Test Print Songs Above Play Count**
 
@@ -96,5 +92,3 @@ Assertion: Compares the captured printed output to the expected string format.
 Test: Verifies the print Songs Above Play Count method by checking if songs with a play count above the threshold (5000) are printed.
 Assertion: Compares the printed output with the expected result for songs with a play count above 5000.
 
-**Evidence of Test Pass**
-................
