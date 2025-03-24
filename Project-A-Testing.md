@@ -106,6 +106,5 @@ Assertion: Compares the printed output with the expected result for songs with a
 **Evidence of Test Pass**
 
 
-<img width="800" alt="test Play Count" src="https://github.com/user-attachments/assets/6d009ea4-b7f2-4bd1-a887-368ccb4250e2" />
-
+<img width="935" alt="Pass test Play Count" src="https://github.com/user-attachments/assets/c64ec743-ee7e-4532-ad8f-cbd8e3a91520" />
 
