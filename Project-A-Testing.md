@@ -47,7 +47,8 @@ Assertion: Compares the output of the string with the expected string "Title: So
 ** Test Add Song**
 
 
-<img width="937" alt="test Add song" src="https://github.com/user-attachments/assets/aab7d33c-6eac-4d3f-acfa-cd6f36d97ee3" />
+<img width="852" alt="test Add song" src="https://github.com/user-attachments/assets/3a0b59ac-f4cb-40b4-82d2-36e87051ea2f" />
+
 
 
 Test: Verifies the add Song method of the Music Streaming App class.
@@ -58,37 +59,53 @@ Check that the details of the added song match the expected title, artist, and p
 
 
 **Evidence of Test Pass**
-..................................
+
+<img width="608" alt="Pass test Add song" src="https://github.com/user-attachments/assets/4dd94f2a-d39b-49e2-a88b-b0e13c6e92b9" />
 
 
 **Test Remove Song**
 
 
-<img width="959" alt="test Remove Song" src="https://github.com/user-attachments/assets/6aa57ff1-2221-4724-a401-8616c69d0be9" />
+<img width="859" alt="test Remove Song" src="https://github.com/user-attachments/assets/f6e3754f-217a-4ef8-bb9b-e13940c17ae5" />
+
 
 Test: Verifies the remove Song method of the Music Streaming App class.
 Adds a song, then removes it and checks the list size.
 Attempts to remove a non-existent song and ensures the list remains empty.
 
+**Evidence of Test Pass**
+
+<img width="695" alt="Pass test remove song" src="https://github.com/user-attachments/assets/89854483-712e-432f-85ec-36f1e2ca0ec5" />
 
 
 **Test Print All Song**
 
 
-<img width="956" alt="test Print All Songs" src="https://github.com/user-attachments/assets/7a5100fa-2364-42ba-8c18-f9ec4e30aa1b" />
+<img width="814" alt="test Print All Songs" src="https://github.com/user-attachments/assets/88f9ddaf-a3f2-43be-b863-ce4c3ed66d41" />
+
 
 
 Test: Verifies the print All Songs method by adding two songs and checking if they are printed correctly.
 Assertion: Compares the captured printed output to the expected string format.
 
+**Evidence of Test Pass**
 
+<img width="734" alt="Pass test print all song" src="https://github.com/user-attachments/assets/b2e8b1a8-e6db-4731-bfa1-58ffa75ad1c2" />
 
 
 **Test Print Songs Above Play Count**
 
 
-<img width="953" alt="test Print Songs Above Play Count" src="https://github.com/user-attachments/assets/69971332-41d5-416b-a55a-1cac57d0d741" />
+
+<img width="959" alt="test Print Songs Above Play Count" src="https://github.com/user-attachments/assets/8fed8cbb-f3c3-4cde-bd94-2099524f523b" />
+
 
 Test: Verifies the print Songs Above Play Count method by checking if songs with a play count above the threshold (5000) are printed.
 Assertion: Compares the printed output with the expected result for songs with a play count above 5000.
+
+**Evidence of Test Pass**
+
+
+<img width="800" alt="test Play Count" src="https://github.com/user-attachments/assets/6d009ea4-b7f2-4bd1-a887-368ccb4250e2" />
+
 
