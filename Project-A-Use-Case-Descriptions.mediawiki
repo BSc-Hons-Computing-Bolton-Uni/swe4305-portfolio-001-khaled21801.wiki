@@ -1,4 +1,4 @@
-#Add A New Song
+*Add A New Song*
 
 {| class="wikitable"
 |+ Add a New Song Use Case
@@ -17,7 +17,7 @@
 | The new song is added to the song list.
 |}
 
-# Remove Song 
+*Remove Song* 
 {| class="wikitable"
 |+ Remove a Song Use Case
 |-
@@ -35,7 +35,8 @@
 | The song is removed from the playlist.
 |}
 
-# View All Songs
+*View All Songs*
+
 {| class="wikitable"
 |+ View All Songs Use Case
 |-
@@ -51,7 +52,7 @@
 | The list of songs is displayed.
 |}
 
-# View songs above play count
+*View songs above play count*
 
 {| class="wikitable"
 |+ View Songs Above Play Count Use Case
