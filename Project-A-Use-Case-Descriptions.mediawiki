@@ -1,4 +1,4 @@
-*Add A New Song*
+Add A New Song
 
 {| class="wikitable"
 |+ Add a New Song Use Case
