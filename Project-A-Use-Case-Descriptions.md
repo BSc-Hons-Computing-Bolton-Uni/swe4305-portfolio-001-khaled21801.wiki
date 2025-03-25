@@ -1,5 +1,4 @@
-
-{| class="wikitable"
+{| 
 |+ Table Title
 |-
 ! Column 1 !! Column 2 !! Column 3
