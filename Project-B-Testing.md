@@ -51,6 +51,7 @@ Tests: After adding a mark, the student’s mark list contains it, and the list 
 **Test Get Grade For Valid Module Index**
 
 Purpose: Checks grade retrieval for a specific mark.
+
 Tests: That the getGradeForModule(int index) method returns the correct grade for the given index if a mark exists.
 
 <img width="959" alt="testGetGradeForValidModuleIndex" src="https://github.com/user-attachments/assets/b11badc4-4e89-42da-83a0-bb4d6bb00c25" />
