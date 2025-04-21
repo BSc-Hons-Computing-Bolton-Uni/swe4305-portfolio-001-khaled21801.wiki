@@ -9,23 +9,23 @@
 | 
 * System is running at main menu.  
 | 
-# User selects “Add student to module”.
-# System prompts: “Enter Module Code:”.
-# User enters module code.
-# System checks if module exists.  
-## If it exists, proceed to step 7.  
-## If it does not exist:  
-## → System prompts: “Enter Module Name:”.  
-## → User enters name.  
-## → System creates module and adds it to list.
-# System prompts: “Enter Student ID:”.
-# User enters ID.
-# System checks if student ID already exists in the module.  
-## If yes → Show error (A1), return to main menu.  
-# System prompts: “Enter Student Name:”.
-# User enters name.
-# System creates Student and adds to the module.
-# System confirms: “Student successfully added to module.”
+* User selects “Add student to module”.
+* System prompts: “Enter Module Code:”.
+* User enters module code.
+* System checks if module exists.  
+* If it exists, proceed to step 7.  
+* If it does not exist:  
+* System prompts: “Enter Module Name:”.  
+* User enters name.  
+* System creates module and adds it to list.
+* System prompts: “Enter Student ID:”.
+* User enters ID.
+* System checks if student ID already exists in the module.  
+* If yes → Show error (A1), return to main menu.  
+* System prompts: “Enter Student Name:”.
+* User enters name.
+* System creates Student and adds to the module.
+* System confirms: “Student successfully added to module.”
 | 
 * Student is added to the specified module.  
 * Module is created if it did not exist.  
