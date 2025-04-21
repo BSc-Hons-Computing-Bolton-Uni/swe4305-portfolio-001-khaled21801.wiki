@@ -1,13 +1,9 @@
 == UC‑01: Add Student to Module ==
 
-{| class="wikitable" cellspacing="0" cellpadding="4"
+{| class="wikitable"
+|+ UC‑01: Add Student to Module
 |-
-! Use‑Case
-! Actor
-! Description
-! Preconditions
-! Steps
-! Postconditions
+! Use‑Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
 |-
 | UC‑01
 | User (Admin)
@@ -19,14 +15,10 @@
 
 == UC‑02: Update Student Marks ==
 
-{| class="wikitable" cellspacing="0" cellpadding="4"
+{| class="wikitable"
+|+ UC‑02: Update Student Marks
 |-
-! Use‑Case
-! Actor
-! Description
-! Preconditions
-! Steps
-! Postconditions
+! Use‑Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
 |-
 | UC‑02
 | User
@@ -38,14 +30,10 @@
 
 == UC‑03: Display Student Grades ==
 
-{| class="wikitable" cellspacing="0" cellpadding="4"
+{| class="wikitable"
+|+ UC‑03: Display Student Grades
 |-
-! Use‑Case
-! Actor
-! Description
-! Preconditions
-! Steps
-! Postconditions
+! Use‑Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
 |-
 | UC‑03
 | User
@@ -57,14 +45,10 @@
 
 == UC‑04: Calculate Module Stats ==
 
-{| class="wikitable" cellspacing="0" cellpadding="4"
+{| class="wikitable"
+|+ UC‑04: Calculate Module Stats
 |-
-! Use‑Case
-! Actor
-! Description
-! Preconditions
-! Steps
-! Postconditions
+! Use‑Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
 |-
 | UC‑04
 | User
@@ -76,14 +60,10 @@
 
 == UC‑05: Exit Program ==
 
-{| class="wikitable" cellspacing="0" cellpadding="4"
+{| class="wikitable"
+|+ UC‑05: Exit Program
 |-
-! Use‑Case
-! Actor
-! Description
-! Preconditions
-! Steps
-! Postconditions
+! Use‑Case !! Actor !! Description !! Preconditions !! Steps !! Postconditions
 |-
 | UC‑05
 | User
