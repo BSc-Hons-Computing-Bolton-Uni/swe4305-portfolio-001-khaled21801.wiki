@@ -1,7 +1,8 @@
 **class diagram**
 
  
-![Untitled Diagram-Page-4 drawio](https://github.com/user-attachments/assets/3c85ce51-c970-4eda-9f2a-788ade9e1bc1)
+![PP3DIiH03CVlVOevpg9zWIAonQk2iDx4Gso74fXcIfEkgFZkPjAMtM5lxI__ZqoEB33BCiQgYy3iJea6zrivLpj1YQ5n9vcH1YEgH9O2JH6-dz92If54qPr5-C9yNphrlxGTp3S4USikVzXrEtxTrNcqrqXQHLVolsfxnSl2s2aCC2flfs](https://github.com/user-attachments/assets/45d18f28-8d79-447d-9d5a-68addc48b1bf)
+
 
 **Use case diagrams**
 
