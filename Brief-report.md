@@ -135,7 +135,7 @@ Despite its benefits, OOP is not without criticisms. Critics argue that OOP can 
 Object-oriented programming remains a cornerstone of modern software development, underpinning many popular programming languages and frameworks. Its four fundamental principles—encapsulation, abstraction, inheritance, and polymorphism—allow developers to write flexible, modular, and maintainable code. By combining these principles with sound design practices such as the SOLID principles and design patterns, developers can build robust and scalable systems. As software engineering continues to evolve, understanding and applying OOP principles remains critical for creating efficient and maintainable codebases.
 
 
-**References (Harvard Style)**
+**References**
 
 1.	Martin, R.C. (2002) Agile Software Development: Principles, Patterns, and Practices. Prentice Hall.
 2.	Booch, G. (2007) Object-Oriented Analysis and Design with Applications. 3rd ed. Addison-Wesley.
