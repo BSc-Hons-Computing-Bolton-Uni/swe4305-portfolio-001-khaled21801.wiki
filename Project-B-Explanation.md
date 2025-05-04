@@ -85,7 +85,8 @@ Minimum
 
 This class enables module-level analytics and management of enrolled students.
 
-<img width="959" alt="moudl1" src="https://github.com/user-attachments/assets/9292bfcf-b67e-40b1-b55e-1c286dfd2c57" />
+<img width="959" alt="modual" src="https://github.com/user-attachments/assets/b54c60e4-b24a-4d74-bcd7-f4e116d973fa" />
+
 
 <img width="959" alt="moudl2" src="https://github.com/user-attachments/assets/7debf5fc-c11b-4c86-8ca8-8db38c350352" />
 
