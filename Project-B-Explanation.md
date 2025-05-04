@@ -62,7 +62,6 @@ This class supports storing and retrieving individual student academic records.
 <img width="959" alt="student 1" src="https://github.com/user-attachments/assets/af844807-e0c9-4d52-bee0-2310555f243e" />
 
 
-<img width="959" alt="student 2" src="https://github.com/user-attachments/assets/b21edb63-af14-47cf-928a-362a1ea9e71a" />
 
 **Module (Class)**
 
