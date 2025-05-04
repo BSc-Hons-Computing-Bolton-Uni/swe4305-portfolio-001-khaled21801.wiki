@@ -146,6 +146,8 @@ Duplicate student or module entries are prevented using conditional checks.
 
 <img width="959" alt="main2" src="https://github.com/user-attachments/assets/b3238b26-85e8-477a-989c-b5847230925e" />
 
+<img width="796" alt="names" src="https://github.com/user-attachments/assets/e5d9eb01-0eaf-4278-8f10-3a6db0dd7a28" />
+
 <img width="959" alt="main3" src="https://github.com/user-attachments/assets/ed01f258-dfad-485e-bd11-ef411e31edaa" />
 
 <img width="959" alt="main4" src="https://github.com/user-attachments/assets/48623e9e-1f95-441a-bc01-b931a04a84e2" />
