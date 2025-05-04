@@ -54,13 +54,11 @@ Key Functionalities:
 addMark(): Adds a new mark to the student’s record.
 
 getMarks(): Returns all recorded marks.
-
-getGradeForModule(index): Retrieves the calculated grade for a particular mark (based on list index).
-
 This class supports storing and retrieving individual student academic records.
 
 <img width="959" alt="student 1" src="https://github.com/user-attachments/assets/af844807-e0c9-4d52-bee0-2310555f243e" />
 
+<img width="455" alt="get mark" src="https://github.com/user-attachments/assets/68b6e9d6-4f7d-4f54-9280-1274c43d5d2f" />
 
 
 **Module (Class)**
