@@ -10,7 +10,7 @@ Before adding a song, check if a song with the same title and artist already exi
 
 **Justification:**
 
-This would keep the song list organized and clean, making it easier for users to browse and manage their music.
+This would keep the song list organised and clean, making it easier for users to browse and manage their music.
 
 **2. No Persistent Storage (Data is Lost After Exit)**
 
@@ -20,7 +20,7 @@ When the user closes the app, all songs are lost because they are only stored in
 
 **Useful Extension:**
 
-Implement file-based saving (like saving to a .txt or .csv file) or serialization so that the list of songs persists between sessions.
+Implement file-based saving (like saving to a .txt or .csv file) or serialisation so that the list of songs persists between sessions.
 
 **Justification:**
 
